@@ -1,8 +1,14 @@
-﻿# doc-bot
+﻿# DocBot
 
-Company chatbot that answers from its own info, using Python and Ollama
+A company chatbot that answers questions using the company's own information.
 
-## Setup
-1. Install Python.
-2. Install the libraries the code imports (see requirements.txt if present).
-3. Add your own settings and data files. Private files are not uploaded.
+## Tech
+Python, Ollama (local AI model)
+
+## Run
+1. Install Ollama and Python.
+2. Create `info.txt` with your company information (not included here).
+3. Run `python chat.py`
+
+## Author
+Syed Mutahir Hussain
